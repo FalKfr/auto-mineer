@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "smartminer",
+  "version": "${version}",
+  "name": "Smart Auto Miner",
+  "description": "Auto-mines a 3x3 area (manual coords or Litematica schematic) with a 3x3 drill pickaxe. Seals lava/water, fixes ghost blocks, stops before the pickaxe breaks.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.smartminer.SmartMinerMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "litematica": "*" }
+}
